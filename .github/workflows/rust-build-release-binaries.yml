@@ -76,7 +76,7 @@ jobs:
 
       - name: install musl-gcc
         if: matrix.target == 'x86_64-unknown-linux-musl'
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v1.6.2
         with:
           packages: musl-tools # provides musl-gcc
           version: 1.0
